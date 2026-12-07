@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="2. JMSConsumer" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="jms.JMSConsumer" />
+    <module name="JMS" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

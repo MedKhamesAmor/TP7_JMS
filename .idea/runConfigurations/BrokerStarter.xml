@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="1. BrokerStarter (EmbededActiveMQ)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="jms.BrokerStarter" />
+    <module name="JMS" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
